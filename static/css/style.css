@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #b1c2c5;
+    background-image: url(../image/dp/Galaxy.jpg);
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    color: white;
+    font-size: 18px;
+    border-bottom: 2px solid #333;
+}
+
+.main {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.explore-button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    border: 2px solid #333;
+    background: none;
+    cursor: pointer;
+    color: white;
+}
+
+.gallery-section {
+    text-align: center;
+    padding: 30px 10px;
+
+    border-top: 2px solid #333;
+}
+
+.gallery-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border: 2px solid #333;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: wheat;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+
+.thumb {
+    width: 50px;
+    height: 80px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #d0dede;
+
+}
+
+.grid-container {
+    border: 2px solid black;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 120px);
+    grid-template-rows: repeat(3, 120px);
+    grid-auto-rows: 50px;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+}
+
+.grid-item {
+    border: 2px solid white;
+    width: auto;
+    color: white;
+}
+
+#item1 {
+    background-color: #bad712;
+    grid-row: 1 / 4;
+}
+
+#item2 {
+    background-color: #bad712;
+    grid-column: 2 / 4;
+}
+.grid-wrap .box {
+    color: white;
+}
+
+.grid-wrap .box p a:link {
+    color: aqua;
+}
+
+.grid-wrap .box p a:hover {
+    color: red;
+}
+
+.grid-conatiner1 {
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+    align-items: center;
+}
+
+.text-box {
+    grid-row: span 2;
+    grid-column: span 2;
+    background-color: #111;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.highlight {
+    color: #ff00ff;
+}
+
+.text-box h1 {
+    font-size: 3rem;
+    color: wheat;
+}
+.text-box a:link {
+    color: aqua;
+}
+.text-box a:hover {
+    color: red;
+}
+
+.text-box p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+.image-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+section {
+    border: 2px solid black;
+}
+
+.grid-conatiner1 .text-box:first-child {
+    box-shadow: 0px 6px 30px -3px rgba(255, 255, 255, 1);
+}
+
+.grid-conatiner1 .text-box:last-child {
+    box-shadow: 0px 6px 30px -3px rgba(255, 255, 255, 1);
+}
+
+.grid-conatiner1 .text-box:nth-child(3) {
+    box-shadow: 0px 6px 30px -3px rgba(255, 255, 255, 1);
+}
